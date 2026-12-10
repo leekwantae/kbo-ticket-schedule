@@ -1,8 +1,8 @@
 window.SPORTS_DATA = {
-  "updatedAt": "2026-12-10T11:57:23+09:00",
+  "updatedAt": "2026-12-11T04:37:44+09:00",
   "queryRange": {
-    "startDate": "2026-12-10",
-    "endDate": "2027-04-09"
+    "startDate": "2026-12-11",
+    "endDate": "2027-04-10"
   },
   "sourceStatus": [
     {
