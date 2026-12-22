@@ -1,8 +1,8 @@
 window.SPORTS_DATA = {
-  "updatedAt": "2026-12-22T20:31:04+09:00",
+  "updatedAt": "2026-12-23T04:16:48+09:00",
   "queryRange": {
-    "startDate": "2026-12-22",
-    "endDate": "2027-04-21"
+    "startDate": "2026-12-23",
+    "endDate": "2027-04-22"
   },
   "sourceStatus": [
     {
@@ -52,14 +52,14 @@ window.SPORTS_DATA = {
       "team": "두산 베어스",
       "success": false,
       "count": 0,
-      "message": "페이지에서 경기정보를 찾지 못했습니다."
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "site": "NOL 티켓",
       "team": "키움 히어로즈",
       "success": false,
       "count": 0,
-      "message": "페이지에서 경기정보를 찾지 못했습니다."
+      "message": "HTTP Error 403: Forbidden"
     }
   ],
   "events": [
