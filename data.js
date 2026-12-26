@@ -1,5 +1,5 @@
 window.SPORTS_DATA = {
-  "updatedAt": "2026-12-27T05:06:32+09:00",
+  "updatedAt": "2026-12-27T08:39:05+09:00",
   "queryRange": {
     "startDate": "2026-12-27",
     "endDate": "2027-04-26"
