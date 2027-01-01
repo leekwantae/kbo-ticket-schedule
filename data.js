@@ -1,5 +1,5 @@
 window.SPORTS_DATA = {
-  "updatedAt": "2027-01-01T01:22:22+09:00",
+  "updatedAt": "2027-01-01T10:23:19+09:00",
   "queryRange": {
     "startDate": "2027-01-01",
     "endDate": "2027-05-01"
@@ -52,14 +52,14 @@ window.SPORTS_DATA = {
       "team": "두산 베어스",
       "success": false,
       "count": 0,
-      "message": "페이지에서 경기정보를 찾지 못했습니다."
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "site": "NOL 티켓",
       "team": "키움 히어로즈",
       "success": false,
       "count": 0,
-      "message": "페이지에서 경기정보를 찾지 못했습니다."
+      "message": "HTTP Error 403: Forbidden"
     }
   ],
   "events": [
